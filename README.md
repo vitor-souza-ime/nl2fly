@@ -1,0 +1,35 @@
+# 🚁 NL2Fly
+
+**A lightweight, LLM-free semantic parsing framework for natural language UAV control with visual perception.**
+
+![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white) ![Webots](https://img.shields.io/badge/Webots-R2025a-2766A3) ![YOLO11n](https://img.shields.io/badge/YOLO-11n-6B46C1) ![CPU](https://img.shields.io/badge/Inference-CPU-16803C) ![Version](https://img.shields.io/badge/Benchmark-v0.2.0-555555)
+
+NL2Fly converts English instructions into parameterized actions for a simulated Crazyflie UAV. It combines deterministic semantic parsing, operational constraints, motion control, YOLO11n and depth sensing. No LLM or cloud API is required.
+
+## 📊 Experimental results
+
+| Evaluation | Observed result |
+|---|---:|
+| Synthetic linguistic commands | 1,086 |
+| Extended corpus exact match (NL2Fly / regex) | 100% / 16.7% |
+| Extended corpus median parser latency | 31.85 µs |
+| Spatial flight missions verified | 60/60 |
+| Mean endpoint RMSE | 5.34 cm |
+| Operational validation outcomes as expected | 25/25 |
+| Snapshot visual missions verified | 20/90 |
+| Continuous visual feedback missions verified | 0/90 |
+| Total robotic trials | 265 |
+
+The visual results are retained in full. The synthetic-to-real image domain gap may contribute to detection failures; the experiment does not isolate this factor from control limitations. The synthetic corpus and narrow regex baseline do not establish unrestricted language generalization. The repetitions use fixed scenario configurations.
+
+## 🔬 Experimental configuration
+
+Windows 10; Intel Core i5-3570 at 3.40 GHz, 16 GB DDR3 RAM, integrated graphics; CPU-only YOLO11n inference; Python 3.11.0, Ultralytics 8.4.220 and PyTorch 2.15.0. Webots models reference R2025a.
+
+## 📦 Artifact status
+
+The repository is being initialized with the verified experimental summary. The full source, raw results, figures and reproduction scripts are distributed separately in the complete publication package; they are not yet present in this repository.
+
+## 📖 Citation
+
+Vitor Amadeu Souza, *NL2Fly: A Lightweight LLM-Free Semantic Parsing Framework for Natural Language UAV Control with Visual Perception*. Manuscript in preparation; publication venue and DOI not yet assigned.
