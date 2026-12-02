@@ -26,9 +26,26 @@ The visual results are retained in full. The synthetic-to-real image domain gap 
 
 Windows 10; Intel Core i5-3570 at 3.40 GHz, 16 GB DDR3 RAM, integrated graphics; CPU-only YOLO11n inference; Python 3.11.0, Ultralytics 8.4.220 and PyTorch 2.15.0. Webots models reference R2025a.
 
+## 🖼️ Simulation and visual perception
+
+| Webots scene (preview) | Onboard YOLO detection (preview) |
+|---|---|
+| ![Webots scene](assets/webots_preview.jpg) | ![YOLO detection](assets/yolo_preview.jpg) |
+
+Both images originate from the recorded experimental run. These are downscaled previews.
+
+## 📈 Data available online
+
+- [Language benchmark by category](results_summary/T01_language.csv)
+- [Mission outcomes](results_summary/T02_missions.csv)
+- [Operational constraints](results_summary/T03_safety.csv)
+- [Computational resources](results_summary/T04_resources.csv)
+- [Visual perception](results_summary/T05_visual.csv)
+- [Paired visual comparison](results_summary/paired_statistics.json)
+
 ## 📦 Artifact status
 
-The repository is being initialized with the verified experimental summary. The full source, raw results, figures and reproduction scripts are distributed separately in the complete publication package; they are not yet present in this repository.
+The repository contains the verified experimental summary, aggregate CSV tables and image previews. The full source, raw results, figures and reproduction scripts are distributed separately in the complete publication package; they are not yet present in this repository.
 
 ## 📖 Citation
 

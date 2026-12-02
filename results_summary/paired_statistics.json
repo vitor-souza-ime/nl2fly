@@ -1,0 +1,9 @@
+{
+  "paired_layouts": 9,
+  "paired_rate_difference": -0.2222222222222222,
+  "cluster_bootstrap_95": [
+    -0.5555555555555556,
+    0
+  ],
+  "note": "Exploratory layout-level interval, not generalization to real flights; Wilson intervals are descriptive and ignore clustering."
+}

@@ -1,0 +1,17 @@
+method,category,n,accuracy_pct,median_us
+regex,ALL,1000,16.7,9.6
+regex,context,60,0.0,9.5
+regex,hover,20,0.0,9.15
+regex,movement,330,5.151515151515151,9.6
+regex,out_of_grammar,48,100.0,9.1
+regex,rotation,132,0.0,9.4
+regex,sequence,308,0.0,9.9
+regex,unsupported,102,100.0,9.299999999999999
+semantic,ALL,1000,100.0,31.850000000000005
+semantic,context,60,100.0,48.25
+semantic,hover,20,100.0,31.099999999999998
+semantic,movement,330,100.0,28.299999999999997
+semantic,out_of_grammar,48,100.0,25.1
+semantic,rotation,132,100.0,31.9
+semantic,sequence,308,100.0,35.1
+semantic,unsupported,102,100.0,27.400000000000002
