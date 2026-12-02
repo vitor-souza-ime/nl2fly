@@ -34,6 +34,20 @@ Windows 10; Intel Core i5-3570 at 3.40 GHz, 16 GB DDR3 RAM, integrated graphics;
 
 Both images originate from the recorded experimental run. These are downscaled previews.
 
+## 📉 Experimental charts
+
+![Semantic accuracy](assets/semantic_accuracy.svg)
+
+![Parsing latency](assets/parser_latency.svg)
+
+![Endpoint error](assets/endpoint_rmse.svg)
+
+![Mission success](assets/mission_success.svg)
+
+## 💻 Source code
+
+The original v0.2.0 [semantic parser](nl2fly/parser.py), [flight reference and constraint functions](nl2fly/flight.py), [visual perception module](nl2fly/vision.py), and [dependencies](requirements.txt) are available here. The complete runner, controllers, worlds, tests, analysis scripts and raw records must also be published before the repository can reproduce the full benchmark.
+
 ## 📈 Data available online
 
 - [Language benchmark by category](results_summary/T01_language.csv)
@@ -45,7 +59,7 @@ Both images originate from the recorded experimental run. These are downscaled p
 
 ## 📦 Artifact status
 
-The repository contains the verified experimental summary, aggregate CSV tables and image previews. The full source, raw results, figures and reproduction scripts are distributed separately in the complete publication package; they are not yet present in this repository.
+The repository contains the core source modules, aggregate CSV tables, charts and image previews. The complete experimental package includes the remaining original source files, all raw results, screenshots, figures and reproduction scripts; the full package has not yet been pushed to this repository.
 
 ## 📖 Citation
 
